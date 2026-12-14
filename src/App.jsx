@@ -1,4 +1,4 @@
-// App.jsx: tela principal do Livro de Receitas.
+// App.jsx: tela principal do Livro de Receitas
 
 import { useEffect, useState } from 'react'
 import Cabecalho from './components/Cabecalho.jsx'
